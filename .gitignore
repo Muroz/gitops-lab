@@ -1,0 +1,9 @@
+# Terragrunt / OpenTofu working files
+.terragrunt-cache/
+.terragrunt-stack/
+.terraform/
+*.tfstate
+*.tfstate.*
+# Local lab state and kubeconfigs (contain cluster admin keys)
+infra/.state/
+infra/.kube/
